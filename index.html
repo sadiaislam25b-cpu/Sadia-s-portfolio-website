@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sadia Islam – Software Engineer</title>
+
+  <!-- Favicon -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👩🏽‍💻</text></svg>">
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&family=Dancing+Script:wght@600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+
+<body>
+
+  <!-- =====================================================
+       STARS CANVAS — sits behind everything on the page
+       Stars are drawn by JS at the bottom of this file
+  ===================================================== -->
+  <canvas id="stars-canvas"></canvas>
+
+
+  <!-- =====================================================
+       NAVBAR
+  ===================================================== -->
+  <nav id="navbar">
+    <div class="container">
+
+      <span class="navbar-logo">Sadia<em>.</em></span>
+
+      <ul class="navbar-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact-form">Contact</a></li>
+      </ul>
+
+      <!-- Dark mode toggle — highlighted with glow ring -->
+      <button class="theme-toggle" id="themeToggle" title="Toggle dark mode">
+        <span class="theme-icon">🌙</span>
+        <span class="toggle-label">Dark</span>
+      </button>
+
+    </div>
+  </nav>
+
+
+  <!-- =====================================================
+       HERO
+  ===================================================== -->
+  <section id="hero">
+
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="dot-grid"></div>
+
+    <div id="hero-waves">
+      <svg viewBox="0 0 1440 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,220 C300,340 650,90 950,210 C1200,310 1360,170 1440,230 L1440,500 L0,500 Z"
+          fill="rgba(175,195,245,0.18)" />
+        <path d="M0,300 C260,200 520,360 820,270 C1100,190 1310,310 1440,270 L1440,500 L0,500 Z"
+          fill="rgba(155,175,235,0.12)" />
+      </svg>
+    </div>
+
+    <div class="container">
+
+      <!--
+        PROFILE PHOTO
+        ➡️ When you have your photo:
+           1. Delete the <div class="hero-photo-placeholder"> line
+           2. Uncomment: <img class="hero-photo-img" src="images/sadia-photo.jpg" alt="Sadia Islam">
+      -->
+      <div class="hero-photo">
+        <div class="hero-photo-placeholder">👩🏽‍💻</div>
+        <div class="photo-ring"></div>
+      </div>
+
+      <div class="hero-text">
+
+        <p class="hero-greeting">Hello, world! I'm</p>
+
+        <h1>Sadia <span class="cursive-accent">Islam</span></h1>
+
+        <p class="hero-title-tag">
+          <span class="tag-dot"></span> Aspiring <strong>Software Engineer</strong> · NYC
+        </p>
+
+        <div class="hero-divider">
+          <span class="divider-diamond">◆</span>
+        </div>
+
+        <p class="hero-line2">
+          I craft web applications with <em>JavaScript, React,</em> and <em>SQL</em> —
+          turning ideas into real, working things.
+        </p>
+
+        <div class="hero-contact-bar">
+          <a href="tel:+19296759627">📞 (929)-675-9627</a>
+          <a href="mailto:sadiaislam25b@gmail.com">✉️ sadiaislam25b@gmail.com</a>
+          <a href="https://github.com/sadiaislam25b-cpu" target="_blank">💻 GitHub</a>
+          <a href="http://www.linkedin.com/in/sadia-islam5" target="_blank">🔗 LinkedIn</a>
+        </div>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact-form" class="btn secondary">Contact Me</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       PROJECTS
+  ===================================================== -->
+  <section id="projects">
+    <div class="container">
+
+      <div class="section-header">
+        <p class="section-cursive">my work</p>
+        <h2 class="section-title">Projects</h2>
+        <p class="section-sub">Here are some things I've built.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- PROJECT 1 -->
+        <div class="project-card">
+          <!--
+            ➡️ ADD SCREENSHOT — delete div below, use:
+            <img class="card-screenshot" src="images/task-manager.png" alt="Task Manager App">
+          -->
+          <div class="card-preview-placeholder task-preview">
+            <span class="card-emoji">📋</span>
+          </div>
+          <div class="card-info">
+            <div class="card-title">Task Manager App</div>
+            <div class="card-buttons">
+              <!-- ➡️ PASTE YOUR LIVE DEMO LINK inside href="" -->
+              <a href="" class="card-btn" target="_blank">Live Demo</a>
+              <!-- ➡️ PASTE YOUR GITHUB REPO LINK inside href="" -->
+              <a href="" class="card-btn" target="_blank">Code</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROJECT 2 -->
+        <div class="project-card">
+          <div class="card-preview-placeholder weather-preview">
+            <span class="card-emoji">☀️</span>
+          </div>
+          <div class="card-info">
+            <div class="card-title">Weather App</div>
+            <div class="card-buttons">
+              <!-- ➡️ PASTE YOUR LIVE DEMO LINK inside href="" -->
+              <a href="" class="card-btn" target="_blank">Live Demo</a>
+              <!-- ➡️ PASTE YOUR GITHUB REPO LINK inside href="" -->
+              <a href="" class="card-btn" target="_blank">Code</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROJECT 3 -->
+        <div class="project-card">
+          <div class="card-preview-placeholder api-preview">
+            <span class="card-emoji">💻</span>
+          </div>
+          <div class="card-info">
+            <div class="card-title">Blog API</div>
+            <div class="card-buttons">
+              <!-- ➡️ PASTE YOUR LIVE DEMO LINK inside href="" -->
+              <a href="" class="card-btn" target="_blank">Live Demo</a>
+              <!-- ➡️ PASTE YOUR GITHUB REPO LINK inside href="" -->
+              <a href="" class="card-btn" target="_blank">Code</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       ABOUT + CONTACT FORM
+  ===================================================== -->
+  <section id="about">
+    <div class="container">
+
+      <div class="about-left">
+        <p class="section-cursive">a little about</p>
+        <h2>Me</h2>
+        <p class="about-tagline">My journey so far.</p>
+
+        <!-- ➡️ Edit this text to be your own story -->
+        <p class="about-bio">
+          I'm a Software Engineering Fellow in NYC, soon to be a full-time
+          software engineer. I love building web applications and solving
+          real-world problems with code. In my free time, I enjoy exploring
+          the city and learning new tech skills.
+        </p>
+
+        <div class="tech-icons">
+          <div class="tech-icon js">JS</div>
+          <div class="tech-icon react">⚛</div>
+          <div class="tech-icon sql">SQL</div>
+        </div>
+      </div>
+
+      <div class="contact-card" id="contact-form">
+        <p class="section-cursive" style="margin-bottom:4px;">say hello</p>
+        <h3 class="contact-heading">Get In Touch</h3>
+
+        <div class="form-field">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Your name" />
+        </div>
+
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="your@email.com" />
+        </div>
+
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Write your message..."></textarea>
+        </div>
+
+        <button class="btn-send">Send Message ✨</button>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       FOOTER
+  ===================================================== -->
+  <footer id="footer">
+    <p class="footer-cursive">let's connect</p>
+    <div class="social-row">
+      <a href="http://www.linkedin.com/in/sadia-islam5" target="_blank" class="social-icon linkedin"
+        title="LinkedIn">in</a>
+      <a href="https://github.com/sadiaislam25b-cpu" target="_blank" class="social-icon github" title="GitHub">gh</a>
+      <a href="mailto:sadiaislam25b@gmail.com" class="social-icon email" title="Email">✉</a>
+      <a href="tel:+19296759627" class="social-icon phone" title="Call me">📞</a>
+    </div>
+    <p class="footer-copy">© 2025 Sadia Islam · Built with ❤️ in NYC</p>
+  </footer>
+
+
+  <script src="js/script.js"></script>
+
+  <script>
+    /* ====================================================
+       DARK MODE TOGGLE
+    ==================================================== */
+    const toggle = document.getElementById('themeToggle');
+    const icon = toggle.querySelector('.theme-icon');
+    const label = toggle.querySelector('.toggle-label');
+    const html = document.documentElement;
+
+    // Load saved preference
+    const saved = localStorage.getItem('theme') || 'light';
+    html.setAttribute('data-theme', saved);
+    updateToggleUI(saved);
+
+    toggle.addEventListener('click', () => {
+      const current = html.getAttribute('data-theme');
+      const next = current === 'dark' ? 'light' : 'dark';
+      html.setAttribute('data-theme', next);
+      updateToggleUI(next);
+      localStorage.setItem('theme', next);
+    });
+
+    function updateToggleUI(theme) {
+      if (theme === 'dark') {
+        icon.textContent = '☀️';
+        label.textContent = 'Light';
+        toggle.classList.add('active');
+      } else {
+        icon.textContent = '🌙';
+        label.textContent = 'Dark';
+        toggle.classList.remove('active');
+      }
+    }
+
+
+    /* ====================================================
+       TWINKLING STARS — drawn on a full-page canvas
+    ==================================================== */
+    const canvas = document.getElementById('stars-canvas');
+    const ctx = canvas.getContext('2d');
+
+    // Make canvas fill the whole page
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = document.body.scrollHeight;
+    }
+    resizeCanvas();
+    window.addEventListener('resize', () => {
+      resizeCanvas();
+      initStars();
+    });
+
+    // Each star object
+    const stars = [];
+    const STAR_COUNT = 120;   // ← increase this number for MORE stars
+
+    function initStars() {
+      stars.length = 0;
+      for (let i = 0; i < STAR_COUNT; i++) {
+        stars.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          radius: Math.random() * 1.4 + 0.4,     // size: 0.4 – 1.8px
+          alpha: Math.random(),                   // current opacity
+          delta: (Math.random() * 0.012) + 0.003, // twinkle speed
+          growing: Math.random() > 0.5,             // fading in or out
+        });
+      }
+    }
+    initStars();
+
+    // Draw & animate every frame
+    function drawStars() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      const isDark = html.getAttribute('data-theme') === 'dark';
+
+      stars.forEach(star => {
+        // Twinkle: fade in and out
+        if (star.growing) {
+          star.alpha += star.delta;
+          if (star.alpha >= 1) { star.alpha = 1; star.growing = false; }
+        } else {
+          star.alpha -= star.delta;
+          if (star.alpha <= 0.05) { star.alpha = 0.05; star.growing = true; }
+        }
+
+        // In light mode: soft indigo stars. In dark mode: white/gold stars.
+        const color = isDark
+          ? `rgba(255, 245, 210, ${star.alpha})`     // warm white-gold
+          : `rgba(108, 92, 231, ${star.alpha * 0.5})`; // soft purple, subtle
+
+        ctx.beginPath();
+        ctx.arc(star.x, star.y, star.radius, 0, Math.PI * 2);
+        ctx.fillStyle = color;
+        ctx.fill();
+
+        // Add a tiny 4-point sparkle cross on the bigger stars
+        if (star.radius > 1.2) {
+          ctx.strokeStyle = color;
+          ctx.lineWidth = 0.5;
+          ctx.beginPath();
+          ctx.moveTo(star.x - star.radius * 2.5, star.y);
+          ctx.lineTo(star.x + star.radius * 2.5, star.y);
+          ctx.moveTo(star.x, star.y - star.radius * 2.5);
+          ctx.lineTo(star.x, star.y + star.radius * 2.5);
+          ctx.stroke();
+        }
+      });
+
+      requestAnimationFrame(drawStars);
+    }
+    drawStars();
+
+
+    /* ====================================================
+       SCROLL REVEAL
+    ==================================================== */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.project-card, .about-left, .contact-card, .section-header').forEach(el => {
+      el.classList.add('reveal');
+      observer.observe(el);
+    });
+  </script>
+
+</body>
+
+</html>
